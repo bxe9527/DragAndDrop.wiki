@@ -140,10 +140,7 @@
             transform.Find("Text").GetComponent<Text>().text = siliao;
 
         }
-
-        transform.GetChild(0).gameObject.SetActive(true);
-        transform.GetChild(0).GetComponent<Image>().sprite = GetDropSprite(data);
-        
+    
     }
 
     public void OnPointerEnter(PointerEventData data)
